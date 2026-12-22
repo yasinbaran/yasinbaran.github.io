@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ef">
+  <meta name="description" content="Yasin Baran’ın seyahatleri, yazılım projeleri ve günlük farkındalık pratiği.">
+  <title>Ana sayfa — Yasin Baran</title>
+  <link rel="stylesheet" href="style.css?v=travel4">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-area">
+        <a class="brand" href="index.html">Yasin Baran<span class="brand-mark" aria-hidden="true">.</span></a>
+        <a class="ai-entry" href="index.html#ask"><span aria-hidden="true">✦</span> Yasin AI</a>
+      </div>
+      <nav class="site-nav" aria-label="Ana menü">
+        <a class="nav-link active" aria-current="page" href="index.html">Ana sayfa</a>
+        <a class="nav-link" href="kesifler.html">Keşifler</a>
+        <a class="nav-link" href="projeler.html">Projeler</a>
+        <a class="nav-link" href="https://yasinbaran-journal.yasinbaran.workers.dev/gunluk.html">Günlük</a>
+        <a class="nav-link" href="about.html">Hakkımda</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Koyu temaya geç">
+          <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Koyu tema</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="folio">
+<section class="welcome"><div><p class="eyebrow">YAZILIM · SEYAHAT · HAREKET</p>
+<h1>Merhaba,<br>ben Yasin<span class="brand-mark">.</span></h1>
+<p>Yazılım mühendisiyim. Patikalarda koşuyor, karavanımla yola çıkıyor ve yol boyunca öğrendiklerimi burada biriktiriyorum.</p>
+<a class="pill" href="about.html">Beni tanı →</a>　<a href="#ask">Yasin AI’a sor ↓</a></div>
+<svg viewBox="0 0 500 380" role="img" aria-label="Dağların arasında gün batımında park etmiş bir karavan">
+<defs><clipPath id="frame"><rect width="500" height="380" rx="30"/></clipPath>
+<path id="pine" d="M0 0l-17 40h8l-16 32h11l-19 36h28v20H5v-20h28L14 72h11L9 40h8Z"/></defs>
+<g clip-path="url(#frame)">
+<rect width="500" height="380" fill="#efe5ce"/><circle cx="334" cy="104" r="64" fill="#e59a63"/>
+<path d="M0 176L121 60l46 46 24-13 98 91 130-91 81 62V380H0" fill="#abb6a1"/>
+<path d="M76 103l45-43 46 46-35-15-9 13-15-16Z" fill="#fff9e9"/>
+<path d="M0 124Q134 135 291 235L500 114V380H0" fill="#779382"/>
+<path d="M0 245Q270 206 500 262V380H0" fill="#bbd1bf"/>
+<path d="M0 212Q138 307 500 273V380H0" fill="#526f60"/>
+<path d="M0 371Q165 291 500 305V380H0" fill="#294d44"/>
+<g fill="#23483f"><use href="#pine" transform="translate(48 84) scale(1.8)"/><use href="#pine" x="104" y="166"/><use href="#pine" transform="translate(475 130) scale(1.5)"/></g>
+<g transform="translate(169 214)"><path d="M0 85V14Q0 0 15 0H150Q161 0 166 10L197 51V85Z" fill="#fff6dd"/>
+<path d="M0 52H197V85H0Z" fill="#d27a49"/><g fill="#284841"><rect x="13" y="14" width="63" height="29" rx="5"/><rect x="93" y="14" width="28" height="29" rx="4"/><path d="M139 14H157L180 44H139Z"/></g>
+<path d="M85 82V9H130V82M45 14V43" fill="none" stroke="#b2ab94" stroke-width="2"/>
+<g fill="#f7dec0" stroke="#223e37" stroke-width="10"><circle cx="36" cy="84" r="13"/><circle cx="160" cy="84" r="13"/></g></g>
+<path d="M208 61q10 -2 16 6q6 -10 16 -10m-4 -20q7 0 11 5q5 -7 12 -7" fill="none" stroke="#395347" stroke-width="2"/>
+</g></svg></section>
+<div class="tiles">
+<a href="kesifler.html"><small>01 / SEYAHAT</small><h2>Keşifler ↗</h2>Karavanla ve karavansız, dünyada izini sürdüğüm rotalar.</a>
+<a href="projeler.html"><small>02 / ÜRETİM</small><h2>Projeler ↗</h2>Yazılım, video ve kendim için geliştirdiğim araçlar.</a>
+<a href="https://yasinbaran-journal.yasinbaran.workers.dev/gunluk.html"><small>03 / FARKINDALIK</small><h2>Günlük ↗</h2>Günün temposuna ara verip kendime sorduğum 32 soru.</a>
+</div>
+<section id="ask" aria-labelledby="ask-title">
+<small>YASİN AI · PROFİL ASİSTANI</small>
+<h2 id="ask-title">Hakkımda neyi merak ediyorsun?</h2>
+<p>Yazılım, seyahat ve projelerim hakkında sorabilirsin. Yanıtlar herkese açık profilimden gelir. Tarayıcıda eşleşmeyen sorular konu seçimi için Cloudflare Workers AI hizmetine gönderilir. Özel bilgi paylaşma.</p>
+<div id="ideas"><button>Hangi ülkeleri gezdin?</button><button>Ne iş yapıyorsun?</button><button>Projelerin neler?</button></div>
+<form id="ask-form"><input aria-label="Yasin hakkında bir soru" placeholder="Yasin hakkında bir soru sor…" maxlength="240" required><button class="pill">Sor →</button></form>
+<div id="reply" role="status" hidden></div>
+</section>
+<script src="profile.js?v=travel4" defer></script>
+<p class="outlinks"><a href="https://www.instagram.com/baranlarinyasin/">Instagram ↗</a> · <a href="https://github.com/yasinbaran">GitHub ↗</a> · <a href="https://www.linkedin.com/in/yasinbaran/">LinkedIn ↗</a> · <a href="https://www.youtube.com/channel/UCwLr0K66ILVKxOx46y0lSNw">YouTube ↗</a></p></main>
+  <footer class="site-footer">
+    <div class="footer-inner"><span>© <span data-current-year></span> Yasin Baran</span><span>Yavaşla · fark et · devam et</span></div>
+  </footer>
+</body>
+</html>
