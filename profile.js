@@ -13,7 +13,7 @@
     ['instagram iletişim sosyal linkedin ulaş takip','Yasin’i Instagram’da @baranlarinyasin adıyla bulabilirsin. LinkedIn ve diğer bağlantıları Hakkımda sayfasında.','about'],
     ['hobi müzik enstrüman ukulele çalıyor','Yasin ukulele çalıyor, video üretiyor ve doğada zaman geçirmeyi seviyor.','about']
   ];
-  const pages = {about:'about.html',projeler:'projeler.html',kesifler:'kesifler.html',yazilar:'yazilar.html',gizlilik:'gizlilik.html',gunluk:'https://yasinbaran-journal.yasinbaran.workers.dev/gunluk.html'};
+  const pages = {about:'about.html',projeler:'projeler.html',kesifler:'kesifler.html',yazilar:'yazilar.html',gizlilik:'gizlilik.html',gunluk:'https://gunluk.baranlarinyasin.com/gunluk.html'};
   const labels = {about:'Hakkımda',projeler:'Projeler',kesifler:'Keşifler',yazilar:'Yazılar',gizlilik:'Gizlilik',gunluk:'Günlük'};
   // Sık sorular. Kalıplar aksansız küçük harfle eşleşir ve sıra önemlidir: ilk uyan yanıt verilir.
   // Yalnızca sitede yazan bilgileri kullan. Bilinmeyeni açıkça söyle.
@@ -206,7 +206,7 @@
       reply.hidden = false;
       reply.textContent = 'Yapay zekâ sorunun konusunu belirliyor…';
       try {
-        const response = await fetch('https://yasinbaran-journal.yasinbaran.workers.dev/api/profile',{method:'POST',credentials:'omit',
+        const response = await fetch('https://gunluk.baranlarinyasin.com/api/profile',{method:'POST',credentials:'omit',
           headers:{'Content-Type':'application/json'},body:JSON.stringify({question:input.value}),signal:AbortSignal.timeout(95000)});
         if (response.ok) {
           const {topic} = await response.json();

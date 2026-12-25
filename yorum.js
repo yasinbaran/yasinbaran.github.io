@@ -2,7 +2,7 @@
 window.readerComments=(box,code)=>{
   const kinds=['Yer','Yemek','Rota'];
   const call=async(route,data)=>{
-    const response=await fetch('https://yasinbaran-journal.yasinbaran.workers.dev/api/'+route,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),signal:AbortSignal.timeout(12000)});
+    const response=await fetch('https://gunluk.baranlarinyasin.com/api/'+route,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),signal:AbortSignal.timeout(12000)});
     const result=await response.json().catch(()=>({}));
     if(!response.ok)throw Object.assign(Error(result.error||''),{shown:!!result.error});
     return result;
