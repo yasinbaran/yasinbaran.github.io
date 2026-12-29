@@ -11782,6 +11782,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Westminster Abbey",
+          "Big Ben",
+          "British Museum",
+          "St Paul’s Cathedral",
+          "Tower of London",
+          "Tower Bridge"
         ]
       },
       {
@@ -11844,6 +11852,12 @@
                 55.95236,
                 -3.193256,
                 "Anıt · Princes Street Gardens ile arası yürüyerek 630 m."
+              ],
+              [
+                "St Giles Katedrali",
+                55.949444,
+                -3.190833,
+                "İbadethane · Mercat Cross ile arası yürüyerek 80 m."
               ]
             ]
           ],
@@ -11934,6 +11948,12 @@
                 55.955,
                 -3.182,
                 "Manzara ve fotoğraf · Holyrood Palace ile aynı rotaya ekleyebilirsin."
+              ],
+              [
+                "Arthur’s Seat",
+                55.944167,
+                -3.161944,
+                "Tepe · Parade Ground ile arası yürüyerek 3,0 km."
               ]
             ]
           ],
@@ -12009,19 +12029,51 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Edinburgh Castle",
+          "St Giles Katedrali",
+          "İskoçya Ulusal Müzesi",
+          "Holyrood Palace",
+          "Calton Hill",
+          "Arthur’s Seat"
         ]
       },
       {
         "city": "Bath",
-        "count": 22
+        "count": 23,
+        "top": [
+          "The Circus",
+          "Jane Austen Merkezi",
+          "Herschel Astronomi Müzesi",
+          "Roma Hamamları",
+          "Pulteney Köprüsü",
+          "Prior Park Bahçesi"
+        ]
       },
       {
         "city": "York",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Ulusal Demiryolları Müzesi",
+          "York Katedrali",
+          "Shambles",
+          "Jorvik Viking Merkezi",
+          "York Kale Müzesi",
+          "York Surları"
+        ]
       },
       {
         "city": "Liverpool",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Liverpool Katedrali",
+          "Liverpool Metropoliten Katedrali",
+          "Walker Sanat Galerisi",
+          "Dünya Müzesi",
+          "Albert Dock",
+          "Uluslararası Kölelik Müzesi"
+        ]
       }
     ],
     "region": "Avrupa",
@@ -12123,6 +12175,30 @@
                 42.693918,
                 23.319592,
                 "Müze · Aziz Georgi Rotondası ile arası yürüyerek 640 m."
+              ],
+              [
+                "Ayasofya Kilisesi",
+                42.696515,
+                23.33152,
+                "İbadethane · „St. Sofia“ Garden ile arası yürüyerek 120 m."
+              ],
+              [
+                "Sveta Nedelya Katedrali",
+                42.696778,
+                23.321551,
+                "İbadethane · Aziz Georgi Rotondası ile arası yürüyerek 220 m."
+              ],
+              [
+                "Banyabaşı Camii",
+                42.699511,
+                23.322575,
+                "İbadethane · Sofia History Museum ile arası yürüyerek 130 m."
+              ],
+              [
+                "Boyana Kilisesi",
+                42.644672,
+                23.266172,
+                "İbadethane · Ulusal Kültür Sarayı meydanı ile arası yürüyerek 7,2 km."
               ]
             ]
           ],
@@ -12294,15 +12370,39 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Aleksandr Nevski Katedrali",
+          "Ayasofya Kilisesi",
+          "Ulusal Arkeoloji Müzesi (Sofya)",
+          "Sveta Nedelya Katedrali",
+          "Banyabaşı Camii",
+          "Boyana Kilisesi"
         ]
       },
       {
         "city": "Filibe",
-        "count": 21
+        "count": 23,
+        "top": [
+          "Plovdiv Roma Tiyatrosu",
+          "Filibe Cuma Camii",
+          "Filibe Antik Stadyumu",
+          "Filibe Piskoposluk Bazilikası",
+          "Filibe Bölge Etnografya Müzesi",
+          "Nebet Tepe"
+        ]
       },
       {
         "city": "Veliko Tırnovo",
-        "count": 18
+        "count": 20,
+        "top": [
+          "Trapezitsa",
+          "Aziz Kırk Şehitler Kilisesi",
+          "Selanikli Aziz Dimitrios Kilisesi",
+          "Aziz Petrus ve Pavlus Kilisesi",
+          "Çarevets Kalesi",
+          "Patriklik Katedrali"
+        ]
       },
       {
         "city": "Varna",
@@ -12499,15 +12599,39 @@
       },
       {
         "city": "Helsinki",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Temppeliaukio Kilisesi",
+          "Ateneum",
+          "Senato Meydanı",
+          "Helsinki Katedrali",
+          "Uspenski Katedrali",
+          "Suomenlinna"
+        ]
       },
       {
         "city": "Turku",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Luostarinmäki El Sanatları Müzesi",
+          "Turku Katedrali",
+          "Turku Kalesi",
+          "Sibelius Müzesi",
+          "Forum Marinum",
+          "Ruissalo Adası"
+        ]
       },
       {
         "city": "Tampere",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Kaleva Kilisesi",
+          "Tampere Ortodoks Kilisesi",
+          "Tampere Katedrali",
+          "Mumin Müzesi",
+          "Särkänniemi",
+          "Näsinneula Kulesi"
+        ]
       },
       {
         "city": "Porvoo",
@@ -12619,6 +12743,30 @@
                 41.69036,
                 44.801393,
                 "Müze · Özgürlük Meydanı ile arası yürüyerek 340 m."
+              ],
+              [
+                "Tiflis Opera ve Bale Tiyatrosu",
+                41.701078,
+                44.796285,
+                "Tiyatro · Gürcistan Ulusal Müzesi ile arası yürüyerek 680 m."
+              ],
+              [
+                "Sioni Katedrali",
+                41.691336,
+                44.807492,
+                "İbadethane · Tiflis Tarih Müzesi ile arası yürüyerek 80 m."
+              ],
+              [
+                "Kartlis Deda",
+                41.688056,
+                44.804722,
+                "Gezi noktası · Holoseum ile arası yürüyerek 520 m."
+              ],
+              [
+                "Kutsal Üçlü Katedrali (Sameba)",
+                41.6975,
+                44.816667,
+                "İbadethane · Gedevanishvili park ile arası yürüyerek 830 m."
               ]
             ]
           ],
@@ -12796,6 +12944,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Tiflis Opera ve Bale Tiyatrosu",
+          "Özgürlük Meydanı",
+          "Sioni Katedrali",
+          "Narikala",
+          "Kartlis Deda",
+          "Kutsal Üçlü Katedrali (Sameba)"
         ]
       },
       {
@@ -12858,6 +13014,18 @@
                 41.64555,
                 41.621956,
                 "Müze · 6 Mayıs Parkı ile arası yürüyerek 680 m."
+              ],
+              [
+                "Batum Meryem Ana Katedrali",
+                41.6464,
+                41.6386,
+                "İbadethane · მარიონეტების თეატრი ile arası yürüyerek 490 m."
+              ],
+              [
+                "Medea Heykeli",
+                41.651111,
+                41.636889,
+                "Anıt · Avrupa Meydanı ile arası yürüyerek 110 m."
               ]
             ]
           ],
@@ -12948,6 +13116,12 @@
                 41.6568,
                 41.642,
                 "Tiflis’ten Batum’a geçişi ayrıca planla. Astronomik saati gördükten sonra bulvar boyunca kıyıyı izle."
+              ],
+              [
+                "Alfabe Kulesi",
+                41.6559,
+                41.6394,
+                "Seyir noktası · Ali ve Nino Heykeli ile arası yürüyerek 550 m."
               ]
             ]
           ],
@@ -12972,6 +13146,12 @@
                 41.642736,
                 41.622922,
                 "Park · 6 Mayıs Parkı ile arası yürüyerek 840 m."
+              ],
+              [
+                "Batum Botanik Bahçesi",
+                41.692717,
+                41.719783,
+                "Bahçe · მარიონეტების თეატრი ile arası yürüyerek 10,6 km."
               ]
             ]
           ],
@@ -13017,15 +13197,39 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Acara Devlet Müzesi",
+          "Batum Meryem Ana Katedrali",
+          "Medea Heykeli",
+          "Ali ve Nino Heykeli",
+          "Alfabe Kulesi",
+          "Batum Botanik Bahçesi"
         ]
       },
       {
         "city": "Mtsheta",
-        "count": 22
+        "count": 23,
+        "top": [
+          "Cvari Manastırı",
+          "Svetitshoveli Katedrali",
+          "Samtavro Manastırı",
+          "Bebris Kalesi",
+          "Armazi",
+          "Şio-Mgvime Manastırı"
+        ]
       },
       {
         "city": "Kutaisi",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Gelati Manastırı",
+          "Sakajia Mağarası Tabiat Anıtı",
+          "Motsameta Manastırı",
+          "Bagrati Katedrali",
+          "Kutaisi Sinagogu",
+          "Kutaisi Devlet Tarih Müzesi"
+        ]
       },
       {
         "city": "Sighnaghi",
@@ -13596,11 +13800,27 @@
     "maps": [
       {
         "city": "Dubai",
-        "count": 33
+        "count": 37,
+        "top": [
+          "Dubai Museum",
+          "Bur Dubai Abra İskelesi",
+          "Dubai Halici",
+          "Gelecek Müzesi",
+          "Burç Halife",
+          "Dubai Çeşmesi"
+        ]
       },
       {
         "city": "Abu Dabi",
-        "count": 23
+        "count": 28,
+        "top": [
+          "Saadiyat Adası",
+          "Zayed Ulusal Müzesi",
+          "Louvre Abu Dabi",
+          "Hz. İsa’nın Annesi Meryem Camii",
+          "Capital Gate",
+          "Şeyh Zayed Büyük Camii"
+        ]
       },
       {
         "city": "Şarika",
@@ -13664,7 +13884,15 @@
     "maps": [
       {
         "city": "Buenos Aires",
-        "count": 32
+        "count": 35,
+        "top": [
+          "Recoleta Mezarlığı",
+          "El Ateneo Grand Splendid",
+          "Teatro Colón",
+          "Buenos Aires Katedrali",
+          "Plaza de Mayo",
+          "Puente de la Mujer"
+        ]
       },
       {
         "city": "Mendoza",
@@ -13865,11 +14093,27 @@
     "maps": [
       {
         "city": "Sidney",
-        "count": 35
+        "count": 38,
+        "top": [
+          "Sydney Harbour Bridge",
+          "Sidney Opera Binası",
+          "Kraliyet Botanik Bahçesi",
+          "Yeni Güney Galler Sanat Galerisi",
+          "Hyde Park",
+          "Avustralya Müzesi"
+        ]
       },
       {
         "city": "Melbourne",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Melbourne Müzesi",
+          "Kraliyet Sergi Binası",
+          "St Patrick Katedrali",
+          "Federation Square",
+          "Victoria Ulusal Galerisi",
+          "Shrine of Remembrance"
+        ]
       },
       {
         "city": "Brisbane",
@@ -13930,7 +14174,15 @@
     "maps": [
       {
         "city": "Bakü",
-        "count": 33
+        "count": 36,
+        "top": [
+          "İçerişehir",
+          "Şirvanşahlar Sarayı",
+          "Kız Kulesi",
+          "Azerbaycan Halı Müzesi",
+          "Flame Towers",
+          "Bibi Heybet Camii"
+        ]
       },
       {
         "city": "Gence",
@@ -14602,11 +14854,27 @@
     "maps": [
       {
         "city": "Rio de Janeiro",
-        "count": 34
+        "count": 40,
+        "top": [
+          "Valongo Rıhtımı",
+          "Rio de Janeiro Katedrali",
+          "Şeker Dağı",
+          "Copacabana",
+          "Rodrigo de Freitas Gölü",
+          "Kurtarıcı İsa Heykeli"
+        ]
       },
       {
         "city": "São Paulo",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Pinacoteca de São Paulo",
+          "São Paulo Katedrali",
+          "São Paulo Belediye Tiyatrosu",
+          "Edifício Copan",
+          "São Paulo Sanat Müzesi",
+          "Ibirapuera Parkı"
+        ]
       },
       {
         "city": "Salvador",
@@ -14992,19 +15260,51 @@
     "maps": [
       {
         "city": "Toronto",
-        "count": 34
+        "count": 39,
+        "top": [
+          "Toronto Adaları",
+          "CN Tower",
+          "Kraliyet Ontario Müzesi",
+          "Bata Ayakkabı Müzesi",
+          "Casa Loma",
+          "Aga Khan Müzesi"
+        ]
       },
       {
         "city": "Vancouver",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Capilano Asma Köprüsü",
+          "Lions Gate Köprüsü",
+          "Stanley Park",
+          "Vancouver Sanat Galerisi",
+          "Vancouver Denizcilik Müzesi",
+          "Queen Elizabeth Parkı"
+        ]
       },
       {
         "city": "Montreal",
-        "count": 23
+        "count": 27,
+        "top": [
+          "Montreal Botanik Bahçesi",
+          "Eski Montreal",
+          "Notre-Dame de Montréal Bazilikası",
+          "Montréal Güzel Sanatlar Müzesi",
+          "Mount Royal",
+          "Aziz Yusuf Oratoryumu"
+        ]
       },
       {
         "city": "Quebec",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Quebec Ulusal Güzel Sanatlar Müzesi",
+          "Abraham Ovası",
+          "Quebec Kalesi",
+          "Notre-Dame de Québec Katedrali",
+          "Place Royale",
+          "Medeniyet Müzesi"
+        ]
       },
       {
         "city": "Ottawa",
@@ -15034,7 +15334,7 @@
     "days": [
       [
         "Santiago",
-        "Museum of Precolombian Art",
+        "Kolomb Öncesi Sanat Müzesi",
         "Mercado Central de Santiago",
         "And halklarının seramik ve dokumalarıyla başla. Plaza de Armas’tan geçip demir çatılı balık pazarında öğle molası ver."
       ],
@@ -15057,7 +15357,15 @@
     "maps": [
       {
         "city": "Santiago",
-        "count": 33
+        "count": 37,
+        "top": [
+          "Bellek ve İnsan Hakları Müzesi",
+          "Kolomb Öncesi Sanat Müzesi",
+          "Santiago Metropolitan Katedrali",
+          "Santa Lucía Tepesi",
+          "Ulusal Güzel Sanatlar Müzesi",
+          "San Cristóbal Tepesi"
+        ]
       },
       {
         "city": "Valparaíso",
@@ -15123,15 +15431,39 @@
     "maps": [
       {
         "city": "Pekin",
-        "count": 34
+        "count": 36,
+        "top": [
+          "Yasak Şehir",
+          "Tiananmen Meydanı",
+          "Çin Ulusal Müzesi",
+          "Jingshan Parkı",
+          "Beihai Parkı",
+          "Gök Tapınağı"
+        ]
       },
       {
         "city": "Şanghay",
-        "count": 21
+        "count": 23,
+        "top": [
+          "Yeşim Buda Tapınağı",
+          "Jing’an Tapınağı",
+          "Nanjing Caddesi",
+          "Şanghay Müzesi",
+          "Yuyuan Bahçesi",
+          "Doğu İncisi Kulesi"
+        ]
       },
       {
         "city": "Xi'an",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Şian Ulu Camii",
+          "Davul Kulesi",
+          "Çan Kulesi",
+          "Şian Surları",
+          "Stel Ormanı",
+          "Büyük Vahşi Kaz Pagodası"
+        ]
       },
       {
         "city": "Chengdu",
@@ -15422,7 +15754,7 @@
       ],
       [
         "Bogotá",
-        "Gold Museum",
+        "Altın Müzesi",
         "Museo de la Independencia Casa del Florero",
         "Kolomb öncesi altın işlerine en az iki saat ayır. Bolívar Meydanı’nın köşesinde, 1810 ayaklanmasının başladığı evi gör."
       ],
@@ -15439,7 +15771,15 @@
     "maps": [
       {
         "city": "Bogotá",
-        "count": 32
+        "count": 37,
+        "top": [
+          "Kolombiya Ulusal Müzesi",
+          "Altın Müzesi",
+          "Plaza de Bolívar",
+          "Bogotá Katedrali",
+          "Botero Müzesi",
+          "Monserrate"
+        ]
       },
       {
         "city": "Medellín",
@@ -15685,7 +16025,7 @@
       [
         "Havana",
         "Plaza de Armas",
-        "Havana Cathedral",
+        "Havana Katedrali",
         "2026’da yakıt sıkıntısı ve uzun elektrik kesintileri yaşandı, gitmeden durumu öğren. Eski kentin en yaşlı meydanından başla. Taş sokaklardan geçip asimetrik çan kuleli barok katedralin meydanına çık."
       ],
       [
@@ -15696,7 +16036,7 @@
       ],
       [
         "Havana",
-        "Fortaleza de San Carlos de la Cabaña",
+        "La Cabaña Kalesi",
         "Castillo de la punta Malecón",
         "Körfezin karşı yakasındaki 18. yüzyıl kalesine araçla geç. Dönüşte Malecón’un başladığı noktada dalgaları izle."
       ]
@@ -15707,7 +16047,15 @@
     "maps": [
       {
         "city": "Havana",
-        "count": 32
+        "count": 34,
+        "top": [
+          "Havana Büyük Tiyatrosu",
+          "Devrim Müzesi",
+          "Havana Katedrali",
+          "Real Fuerza Kalesi",
+          "Morro Kalesi",
+          "La Cabaña Kalesi"
+        ]
       },
       {
         "city": "Trinidad",
@@ -16078,20 +16426,20 @@
     "days": [
       [
         "Quito",
-        "Plaza de la Independencia",
-        "Iglesia de la Compañia de Jesus",
+        "Bağımsızlık Meydanı",
+        "La Compañía Kilisesi",
         "Başkanlık sarayı ve katedralin bulunduğu meydandan başla. Birkaç adım ötede altın varakla kaplı Cizvit kilisesinin içini gör."
       ],
       [
         "Quito",
-        "Conjunto monumental San Francisco",
+        "San Francisco Bazilikası ve Manastırı",
         "Calle de la Ronda",
         "16. yüzyılda kurulan manastırın önündeki geniş meydanda dur. Akşama doğru zanaat atölyeleriyle bilinen dar sokağa in."
       ],
       [
         "Quito",
-        "Basílica del Voto Nacional",
-        "Panecillo",
+        "Ulusal Yemin Bazilikası",
+        "El Panecillo",
         "Neo-gotik bazilikada oluk ağızlarındaki Ekvador hayvanlarını ara, açıksa kulelere çık. Kanatlı Meryem heykelinin tepesine taksiyle git."
       ]
     ],
@@ -16101,7 +16449,15 @@
     "maps": [
       {
         "city": "Quito",
-        "count": 33
+        "count": 34,
+        "top": [
+          "Ulusal Yemin Bazilikası",
+          "Bağımsızlık Meydanı",
+          "Quito Metropolitan Katedrali",
+          "La Compañía Kilisesi",
+          "San Francisco Bazilikası ve Manastırı",
+          "El Panecillo"
+        ]
       },
       {
         "city": "Guayaquil",
@@ -16170,19 +16526,51 @@
     "maps": [
       {
         "city": "Kahire",
-        "count": 30
+        "count": 35,
+        "top": [
+          "Tahrir Meydanı",
+          "Mısır Müzesi",
+          "El-Ezher Camii",
+          "Tolunoğlu Camii",
+          "Kahire Kalesi",
+          "Kavalalı Mehmet Ali Paşa Camii"
+        ]
       },
       {
         "city": "Luksor",
-        "count": 19
+        "count": 22,
+        "top": [
+          "Krallar Vadisi",
+          "Deir el-Bahari",
+          "Medinet Habu",
+          "Memnon Heykelleri",
+          "Karnak tapınak kompleksi",
+          "Luksor Tapınağı"
+        ]
       },
       {
         "city": "Asvan",
-        "count": 20
+        "count": 22,
+        "top": [
+          "Kubbet el-Hawa",
+          "Elefantin",
+          "Nübye Müzesi",
+          "Seheyl Adası",
+          "Philae Tapınağı",
+          "Eski Asvan Barajı"
+        ]
       },
       {
         "city": "İskenderiye",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Kayıtbay Kalesi",
+          "Ebu’l-Abbas el-Mürsî Camii",
+          "Kom eş-Şukafa Yeraltı Mezarları",
+          "Greko-Romen Müzesi",
+          "İskenderiye Ulusal Müzesi",
+          "Yeni İskenderiye Kütüphanesi"
+        ]
       },
       {
         "city": "Hurgada",
@@ -16286,7 +16674,7 @@
       [
         "Tallinn",
         "Viru Gate",
-        "St. Olaf's church",
+        "Aziz Olaf Kilisesi",
         "İkiz kuleli kapıdan surların içine gir. Pikk Sokağı’nı izleyerek kuleli kiliseye ulaş ve açıksa merdivenlerle yukarı çık."
       ],
       [
@@ -16302,11 +16690,27 @@
     "maps": [
       {
         "city": "Tallinn",
-        "count": 35
+        "count": 37,
+        "top": [
+          "Toompea Kalesi",
+          "Aleksandr Nevski Katedrali",
+          "Azize Meryem Katedrali",
+          "Aziz Nikola Kilisesi",
+          "Aziz Olaf Kilisesi",
+          "Kadriorg Sarayı"
+        ]
       },
       {
         "city": "Tartu",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Tartu Üniversitesi Botanik Bahçesi",
+          "Aziz Yuhanna Kilisesi",
+          "Belediye Meydanı",
+          "Eski Gözlemevi",
+          "Toome Tepesi",
+          "Aziz Pavlus Kilisesi"
+        ]
       },
       {
         "city": "Pärnu",
@@ -16348,20 +16752,20 @@
     "days": [
       [
         "Addis Ababa",
-        "National Museum of Ethiopia",
-        "Holy Trinity Cathedral",
+        "Etiyopya Ulusal Müzesi",
+        "Kutsal Üçlü Birlik Katedrali",
         "3,2 milyon yıllık Lucy’nin bulunduğu müzeyi gez. Fosil 2026’da yurt dışında sergilendi, salonda çoğu zaman kopyası duruyor. Ardından İmparator Haile Selassie’nin mezarının bulunduğu katedrale geç."
       ],
       [
         "Addis Ababa",
-        "St George's Cathedral",
+        "Aziz Yorgi Katedrali",
         "TOMOCA ቶሞካ ቡና",
         "Adwa Zaferi’yle anılan sekizgen katedrali ziyaret et. Piassa sokaklarından 1950’lerde açılan kahve kavurucusuna yürü."
       ],
       [
         "Addis Ababa",
         "Unity Park",
-        "\"Red Terror\" Martyrs Memorial Museum",
+        "Kızıl Terör Şehitleri Müzesi",
         "Saray alanındaki tarihî yapıları ve bahçeleri gez, biletini önceden kontrol et. Sonra Derg döneminin kurbanlarını anlatan müzeye geç."
       ]
     ],
@@ -16371,7 +16775,15 @@
     "maps": [
       {
         "city": "Addis Ababa",
-        "count": 35
+        "count": 36,
+        "top": [
+          "Etiyopya Ulusal Müzesi",
+          "Kutsal Üçlü Birlik Katedrali",
+          "Aziz Yorgi Katedrali",
+          "Mercato",
+          "Kızıl Terör Şehitleri Müzesi",
+          "Meskel Meydanı"
+        ]
       },
       {
         "city": "Lalibela",
@@ -17213,19 +17625,51 @@
     "maps": [
       {
         "city": "Zagreb",
-        "count": 36
+        "count": 40,
+        "top": [
+          "Hırvat Ulusal Tiyatrosu",
+          "Ban Jelačić Meydanı",
+          "Zagreb Cathedral",
+          "Kırık İlişkiler Müzesi",
+          "Aziz Mark Kilisesi",
+          "Mirogoj Mezarlığı"
+        ]
       },
       {
         "city": "Dubrovnik",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Fort Lovrijenac",
+          "Dubrovnik Surları",
+          "Sponza Palace",
+          "Rektör'ün Sarayı",
+          "Dubrovnik Katedrali",
+          "Lokrum Adası"
+        ]
       },
       {
         "city": "Split",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Diocletianus Sarayı",
+          "Jüpiter Tapınağı, Split",
+          "Saint Domnius Katedrali",
+          "Archaeological Museum",
+          "Hırvat Arkeolojik Anıtları Müzesi",
+          "Marjan"
+        ]
       },
       {
         "city": "Zadar",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Aziz Krševan Kilisesi",
+          "Azize Meryem Kilisesi",
+          "Aziz Donat Kilisesi",
+          "Aziz Anastasia Katedrali",
+          "Deniz Orgu",
+          "Güneşe Selam"
+        ]
       },
       {
         "city": "Rovinj",
@@ -17328,7 +17772,7 @@
       ],
       [
         "Cakarta",
-        "Jakarta Cathedral",
+        "Cakarta Katedrali",
         "Pasar Baru Square",
         "1901 tarihli neo-gotik katedrali ve karşısındaki İstiklal Camii’ni birlikte gör. 19. yüzyıldan kalma çarşı caddesine yürü."
       ],
@@ -17345,11 +17789,27 @@
     "maps": [
       {
         "city": "Cakarta",
-        "count": 31
+        "count": 34,
+        "top": [
+          "Cakarta Tarih Müzesi",
+          "Wayang Müzesi",
+          "Cakarta Katedrali",
+          "İstiklal Camii",
+          "Monas",
+          "Endonezya Ulusal Müzesi"
+        ]
       },
       {
         "city": "Yogyakarta",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Tugu Anıtı",
+          "Malioboro Caddesi",
+          "Vredeburg Kalesi",
+          "Sonobudoyo Müzesi",
+          "Kauman Ulu Camii",
+          "Taman Sari"
+        ]
       },
       {
         "city": "Ubud",
@@ -17391,8 +17851,8 @@
     "days": [
       [
         "Yeni Delhi",
-        "India Gate",
-        "National Museum",
+        "Hindistan Kapısı",
+        "Hindistan Ulusal Müzesi",
         "Savaş anıtını sabah serinliğinde gör. Tören bulvarı yönünde ilerleyip İndus uygarlığı buluntularının sergilendiği müzeye geç."
       ],
       [
@@ -17414,19 +17874,51 @@
     "maps": [
       {
         "city": "Yeni Delhi",
-        "count": 35
+        "count": 39,
+        "top": [
+          "Kızıl Kale",
+          "Cuma Camii",
+          "Hindistan Ulusal Müzesi",
+          "Hindistan Kapısı",
+          "Purana Kila",
+          "Humayun Türbesi"
+        ]
       },
       {
         "city": "Agra",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Tac Mahal",
+          "Agra Kalesi",
+          "Cuma Camii",
+          "Mirza Gıyas Bey Türbesi",
+          "Chini Ka Rauza",
+          "Mehtab Bagh"
+        ]
       },
       {
         "city": "Jaipur",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Amber Kalesi",
+          "Su Sarayı",
+          "Rüzgâr Sarayı",
+          "Jantar Mantar, Jaipur",
+          "Şehir Sarayı",
+          "Albert Hall Museum"
+        ]
       },
       {
         "city": "Varanasi",
-        "count": 22
+        "count": 26,
+        "top": [
+          "Dhamek Stupası",
+          "Alemgir Camii",
+          "Kashi Vishwanath Tapınağı",
+          "Bharat Mata Tapınağı",
+          "Durga Tapınağı",
+          "Ramnagar Kalesi"
+        ]
       },
       {
         "city": "Mumbai",
@@ -17434,7 +17926,15 @@
       },
       {
         "city": "Kolkata",
-        "count": 22
+        "count": 25,
+        "top": [
+          "Dakshineswar Kali Tapınağı",
+          "Howrah Köprüsü",
+          "Nakhoda Camii",
+          "Hindistan Müzesi",
+          "Aziz Pavlus Katedrali",
+          "Victoria Anıtı"
+        ]
       }
     ],
     "atlasFile": true,
@@ -17483,15 +17983,39 @@
     "maps": [
       {
         "city": "Dublin",
-        "count": 33
+        "count": 36,
+        "top": [
+          "Christ Church Cathedral",
+          "St Patrick Katedrali",
+          "Dublin Kalesi",
+          "St Stephens Green",
+          "National Museum of Ireland - Archaeology",
+          "İrlanda Ulusal Galerisi"
+        ]
       },
       {
         "city": "Galway",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Eyre Meydanı",
+          "Shop Street",
+          "Aziz Nikola Kilisesi",
+          "Galway Şehir Müzesi",
+          "Galway Katedrali",
+          "Menlo Kalesi"
+        ]
       },
       {
         "city": "Cork",
-        "count": 22
+        "count": 24,
+        "top": [
+          "Blarney Kalesi",
+          "Azize Meryem ve Azize Anna Katedrali",
+          "Shandon Azize Anna Kilisesi",
+          "İngiliz Pazarı",
+          "Aziz Fin Barre Katedrali",
+          "Blackrock Kalesi"
+        ]
       },
       {
         "city": "Kilkenny",
@@ -17531,7 +18055,7 @@
       ],
       [
         "Tahran",
-        "National Museum of Iran",
+        "İran Ulusal Müzesi",
         "Malek National Museum and Library",
         "Persepolis kabartmaları ve minyatürler için planlandı. Savaş nedeniyle büyük müzelerin çoğu kapatılmış, koleksiyonlar depoya alınmıştı. Yeniden açılmalarını bekle."
       ],
@@ -17548,15 +18072,39 @@
     "maps": [
       {
         "city": "Tahran",
-        "count": 33
+        "count": 38,
+        "top": [
+          "Tahran Büyük Çarşısı",
+          "Gülistan Sarayı",
+          "İran Ulusal Müzesi",
+          "Tahran Çağdaş Sanat Müzesi",
+          "Azadi Kulesi",
+          "Milad Kulesi"
+        ]
       },
       {
         "city": "İsfahan",
-        "count": 22
+        "count": 24,
+        "top": [
+          "Çehel Sütun",
+          "Nakş-ı Cihan Meydanı",
+          "Şeyh Lütfullah Camii",
+          "Mescid-i Şah",
+          "Khaju Köprüsü",
+          "Siosepol Köprüsü"
+        ]
       },
       {
         "city": "Şiraz",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Nasır el-Mülk Camii",
+          "Vekil Çarşısı",
+          "Vekil Camii",
+          "Kerim Han Kalesi",
+          "Hâfıziye",
+          "Eram Bahçesi"
+        ]
       },
       {
         "city": "Yezd",
@@ -17661,20 +18209,20 @@
     "days": [
       [
         "Reykjavík",
-        "Hallgrímskirkja",
+        "Hallgrímskirkja Kilisesi",
         "Laugavegur",
         "Bazalt sütunları andıran kilisenin kulesinden renkli çatılara bak. Skólavörðustígur’dan aşağı inip ana alışveriş caddesine geç."
       ],
       [
         "Reykjavík",
         "Harpa",
-        "Reykjavík Art Museum - Hafnarhús",
+        "Reykjavik Sanat Müzesi",
         "Cephesi Ólafur Elíasson’la tasarlanan konser salonunun içinde dolaş. Eski limana yürüyüp Erró koleksiyonuyla bilinen müzeye gir."
       ],
       [
         "Reykjavík",
-        "Tjörnin",
-        "National Museum of Iceland",
+        "Tjörnin Gölü",
+        "İzlanda Ulusal Müzesi",
         "Göl kıyısındaki kuşları ve belediye binasını gör. Suyu izleyerek Viking döneminden bugüne uzanan müzeye ulaş."
       ]
     ],
@@ -17684,7 +18232,15 @@
     "maps": [
       {
         "city": "Reykjavík",
-        "count": 35
+        "count": 35,
+        "top": [
+          "İzlanda Ulusal Müzesi",
+          "Tjörnin Gölü",
+          "Reykjavik Sanat Müzesi",
+          "İzlanda Fallus Müzesi",
+          "Hallgrímskirkja Kilisesi",
+          "Imagine Barış Kulesi"
+        ]
       },
       {
         "city": "Akureyri",
@@ -17867,7 +18423,7 @@
     "days": [
       [
         "Amman",
-        "Roman Theater",
+        "Roma Tiyatrosu",
         "Colonnaded Street",
         "2. yüzyıldan kalan 6.000 kişilik tiyatronun üst basamaklarına çık. Önündeki meydanda Roma sütunlarını gör."
       ],
@@ -17879,7 +18435,7 @@
       ],
       [
         "Amman",
-        "The Jordan Museum",
+        "Ürdün Müzesi",
         "Souq El-Khodra",
         "Ayn Gazal heykellerini ve Ölü Deniz Parşömenleri bölümünü gör. Aşağı şehirdeki sebze pazarına yürü."
       ]
@@ -17890,7 +18446,15 @@
     "maps": [
       {
         "city": "Amman",
-        "count": 32
+        "count": 35,
+        "top": [
+          "Kral I. Abdullah Camii",
+          "Amman Kalesi",
+          "Herkül Tapınağı",
+          "Roma Tiyatrosu",
+          "Hüseyni Ulu Camii",
+          "Ürdün Müzesi"
+        ]
       },
       {
         "city": "Petra (Vadi Musa)",
@@ -17962,23 +18526,63 @@
     "maps": [
       {
         "city": "Tokyo",
-        "count": 34
+        "count": 37,
+        "top": [
+          "Tokyo Skytree",
+          "Ueno Parkı",
+          "Tokyo Ulusal Müzesi",
+          "Yasukuni Tapınağı",
+          "Meiji Tapınağı",
+          "Tokyo Kulesi"
+        ]
       },
       {
         "city": "Kyoto",
-        "count": 23
+        "count": 27,
+        "top": [
+          "Kiyomizu Tapınağı",
+          "Ginkaku-ji",
+          "Nijō Kalesi",
+          "Kinkaku-ji",
+          "Tō-ji",
+          "Fushimi Inari Tapınağı"
+        ]
       },
       {
         "city": "Osaka",
-        "count": 23
+        "count": 27,
+        "top": [
+          "Umeda Sky Building",
+          "Osaka Kalesi",
+          "Shitennō-ji",
+          "Tsūtenkaku",
+          "Osaka Akvaryumu Kaiyukan",
+          "Sumiyoshi-taisha"
+        ]
       },
       {
         "city": "Hiroşima",
-        "count": 22
+        "count": 24,
+        "top": [
+          "Hiroşima Barış Anıtı Müzesi",
+          "Hiroşima Barış Parkı",
+          "Hiroşima Barış Anıtı",
+          "Hiroşima Sanat Müzesi",
+          "Hiroşima Kalesi",
+          "Shukkei-en Bahçesi"
+        ]
       },
       {
         "city": "Nara",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Gangō-ji Tapınağı",
+          "Kōfuku-ji Tapınağı",
+          "Nara Ulusal Müzesi",
+          "Tōdai-ji Tapınağı",
+          "Nara Parkı",
+          "Kasuga Taisha Tapınağı"
+        ]
       }
     ],
     "atlasFile": true,
@@ -18004,20 +18608,20 @@
     "days": [
       [
         "Astana",
-        "Bayterek Tower",
+        "Bayterek Kulesi",
         "Khan Shatyr",
         "Altın küreli kuleden planlı başkentin eksenine bak. Bulvar boyunca batıya ilerleyip Norman Foster’ın çadır biçimli yapısına ulaş."
       ],
       [
         "Astana",
-        "Palace of Peace and Reconciliation",
+        "Barış ve Uzlaşma Sarayı",
         "Kazakh Eli monument",
         "Foster imzalı cam tepeli piramidi rehberli turla gez. Geniş meydanda, tepesinde Samruk kuşu bulunan sütunu gör."
       ],
       [
         "Astana",
-        "National Museum of the Republic of Kazakhstan",
-        "Botanical Garden",
+        "Kazakistan Ulusal Müzesi",
+        "Astana Botanik Bahçesi",
         "Altın Adam zırhının sergilendiği salonla başla. Ardından araçla botanik parkına geçip rüzgâra karşı kat kat giyinerek yürü."
       ]
     ],
@@ -18027,11 +18631,27 @@
     "maps": [
       {
         "city": "Astana",
-        "count": 33
+        "count": 35,
+        "top": [
+          "Astana Operası",
+          "Bayterek Kulesi",
+          "Astana Botanik Bahçesi",
+          "Kazakistan Ulusal Müzesi",
+          "Hazret Sultan Camii",
+          "Barış ve Uzlaşma Sarayı"
+        ]
       },
       {
         "city": "Almatı",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Almatı Merkez Camii",
+          "Yükseliş Katedrali",
+          "Halk Çalgıları Müzesi",
+          "Kazakistan Devlet Merkez Müzesi",
+          "Kasteyev Sanat Müzesi",
+          "Köktöbe"
+        ]
       },
       {
         "city": "Türkistan",
@@ -18073,7 +18693,7 @@
     "days": [
       [
         "Nairobi",
-        "Nairobi National Museum",
+        "Nairobi Ulusal Müzesi",
         "John Michuki Memorial Park",
         "İnsanın evrimine ait fosilleri ve Joy Adamson’ın çizimlerini gör. Müzeden çıkınca nehir kıyısında yenilenen parkta yürü."
       ],
@@ -18085,8 +18705,8 @@
       ],
       [
         "Nairobi",
-        "National Railway Museum",
-        "Kenyatta International Conference Centre (KICC)",
+        "Nairobi Demiryolu Müzesi",
+        "KICC Kulesi",
         "Uganda Demiryolu’nun lokomotiflerini incele. İş merkezine dönüp terası açıksa silindir biçimli kuleden şehre bak."
       ]
     ],
@@ -18096,7 +18716,15 @@
     "maps": [
       {
         "city": "Nairobi",
-        "count": 33
+        "count": 34,
+        "top": [
+          "Nairobi Ulusal Müzesi",
+          "Uhuru Parkı",
+          "Jamia Camii",
+          "KICC Kulesi",
+          "Nairobi Demiryolu Müzesi",
+          "Bomas of Kenya"
+        ]
       },
       {
         "city": "Mombasa",
@@ -18211,20 +18839,20 @@
     "days": [
       [
         "Phnom Penh",
-        "The Royal Palace and Silver Pagoda",
+        "Kraliyet Sarayı",
         "Sisowath Quay",
         "Omuz ve dizleri örten giysilerle sarayı gez. Gümüş Pagoda’dan sonra Tonle Sap ile Mekong’un birleştiği kıyıya çık."
       ],
       [
         "Phnom Penh",
-        "The National Museum of Cambodia",
+        "Kamboçya Ulusal Müzesi",
         "Wat Ounalom",
         "Kızıl binadaki Angkor heykellerini ve iç avluyu gör. Nehre doğru yürüyüp ülkenin Budist merkezlerinden biri olan manastıra uğra."
       ],
       [
         "Phnom Penh",
         "Wat Phnom",
-        "Central Market",
+        "Merkez Pazarı",
         "Şehre adını veren tepedeki tapınağa çık. Güneye yürüyüp 1937 tarihli art deco kubbeli pazarda yemek molası ver."
       ]
     ],
@@ -18234,11 +18862,27 @@
     "maps": [
       {
         "city": "Phnom Penh",
-        "count": 36
+        "count": 38,
+        "top": [
+          "Merkez Pazarı",
+          "Kamboçya Ulusal Müzesi",
+          "Kraliyet Sarayı",
+          "Gümüş Pagoda",
+          "Bağımsızlık Anıtı",
+          "Tuol Sleng Soykırım Müzesi"
+        ]
       },
       {
         "city": "Siem Reap",
-        "count": 22
+        "count": 27,
+        "top": [
+          "Ta Prohm",
+          "Angkor Thom",
+          "Baphuon",
+          "Bayon",
+          "Phnom Bakheng",
+          "Angkor Vat"
+        ]
       },
       {
         "city": "Battambang",
@@ -18431,11 +19075,27 @@
     "maps": [
       {
         "city": "Seul",
-        "count": 34
+        "count": 38,
+        "top": [
+          "Gyeongbokgung Sarayı",
+          "Changdeokgung Sarayı",
+          "Jongmyo Tapınağı",
+          "Namdaemun Kapısı",
+          "Namsan Seul Kulesi",
+          "Kore Ulusal Müzesi"
+        ]
       },
       {
         "city": "Busan",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Taejongdae",
+          "Jagalchi Balık Pazarı",
+          "Gukje Pazarı",
+          "Yongdusan Parkı",
+          "BM Anıt Mezarlığı",
+          "Gwangalli Plajı"
+        ]
       },
       {
         "city": "Gyeongju",
@@ -18478,7 +19138,7 @@
       ],
       [
         "Priştine",
-        "Kosovo National Museum",
+        "Kosova Müzesi",
         "Pristina Ethnographic Museum",
         "Tahtta oturan tanrıça heykelciğini ara. Eski mahalledeki Emin Gjiku konağında Osmanlı dönemi yaşamını izle."
       ],
@@ -18495,11 +19155,27 @@
     "maps": [
       {
         "city": "Priştine",
-        "count": 34
+        "count": 35,
+        "top": [
+          "Kosova Müzesi",
+          "Newborn Anıtı",
+          "Kosova Millî Kütüphanesi",
+          "Kurtarıcı İsa Kilisesi",
+          "Azize Rahibe Teresa Katedrali",
+          "Gračanica Manastırı"
+        ]
       },
       {
         "city": "Prizren",
-        "count": 21
+        "count": 24,
+        "top": [
+          "Ljeviš Meryem Ana Kilisesi",
+          "Taş Köprü",
+          "Sinan Paşa Camii",
+          "Kutsal Kurtarıcı Kilisesi",
+          "Prizren Kalesi",
+          "Kutsal Başmelekler Manastırı"
+        ]
       },
       {
         "city": "Peja (İpek)",
@@ -18632,7 +19308,15 @@
       },
       {
         "city": "Luang Prabang",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Wat Xieng Thong",
+          "Wat Sen",
+          "Haw Pha Bang",
+          "Kraliyet Sarayı Müzesi",
+          "Phousi Tepesi",
+          "Wat Pa Phon Phao"
+        ]
       },
       {
         "city": "Vang Vieng",
@@ -18695,7 +19379,15 @@
     "maps": [
       {
         "city": "Beyrut",
-        "count": 35
+        "count": 40,
+        "top": [
+          "Beyrut Ulusal Müzesi",
+          "Sursock Müzesi",
+          "Aziz Yorgi Maruni Katedrali",
+          "Muhammed el-Emin Camii",
+          "Aziz Yorgi Rum Ortodoks Katedrali",
+          "Ömeri Ulu Camii"
+        ]
       },
       {
         "city": "Trablusşam",
@@ -19133,8 +19825,8 @@
     "days": [
       [
         "Vilnius",
-        "Vilnius Cathedral",
-        "Gediminas Tower",
+        "Vilnius Katedrali",
+        "Gediminas Kulesi",
         "Meydandaki ayrı çan kulesini ve katedralin şapelini gör. Tepeye yürüyerek ya da asansörle çıkıp kiremit çatılara bak."
       ],
       [
@@ -19156,11 +19848,27 @@
     "maps": [
       {
         "city": "Vilnius",
-        "count": 36
+        "count": 39,
+        "top": [
+          "Şafak Kapısı",
+          "Azize Anna Kilisesi",
+          "Vilnius Katedrali",
+          "Gediminas Kulesi",
+          "Üç Haç Tepesi",
+          "Aziz Petrus ve Pavlus Kilisesi"
+        ]
       },
       {
         "city": "Kaunas",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Dokuzuncu Kale",
+          "Kaunas Kalesi",
+          "Kaunas Katedrali",
+          "Čiurlionis Ulusal Sanat Müzesi",
+          "Diriliş Bazilikası",
+          "Pažaislis Manastırı"
+        ]
       },
       {
         "city": "Klaipėda",
@@ -19168,7 +19876,15 @@
       },
       {
         "city": "Trakai",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Meryem Ana Ziyaret Bazilikası",
+          "Yarımada Kalesi",
+          "Trakai Kenesası",
+          "Trakai Ada Kalesi",
+          "Galvė Gölü",
+          "Užutrakis Malikânesi"
+        ]
       },
       {
         "city": "Nida",
@@ -19210,7 +19926,7 @@
       ],
       [
         "Riga",
-        "Central Market",
+        "Riga Merkez Çarşısı",
         "Riga Panorama",
         "Zeplin hangarlarının çatılarıyla kurulan pavyonlarda füme balık ve peynir tat. Yakındaki Bilimler Akademisi’nin terasından şehre bak."
       ]
@@ -19221,7 +19937,15 @@
     "maps": [
       {
         "city": "Riga",
-        "count": 33
+        "count": 38,
+        "top": [
+          "Riga Merkez Çarşısı",
+          "Aziz Petrus Kilisesi",
+          "Letonya İşgal Müzesi",
+          "Riga Katedrali",
+          "Barut Kulesi",
+          "Özgürlük Anıtı"
+        ]
       },
       {
         "city": "Sigulda",
@@ -19290,15 +20014,39 @@
     "maps": [
       {
         "city": "Marakeş",
-        "count": 30
+        "count": 31,
+        "top": [
+          "Majorelle Bahçesi",
+          "Ben Yusuf Medresesi",
+          "Jemaa el-Fna",
+          "Koutoubia Mosque",
+          "El Badi Palace",
+          "El Bahia Palace"
+        ]
       },
       {
         "city": "Fes",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Dar Batha Müzesi",
+          "Bab Bou Jeloud",
+          "Ebu İnaniye Medresesi",
+          "Attârîn Medresesi",
+          "Endülüs Camii",
+          "Merini Türbeleri"
+        ]
       },
       {
         "city": "Kazablanka",
-        "count": 23
+        "count": 25,
+        "top": [
+          "El Hank Feneri",
+          "II. Hasan Camii",
+          "Kazablanka Saat Kulesi",
+          "Kazablanka Katedrali",
+          "Notre-Dame de Lourdes Kilisesi",
+          "Fas Yahudiliği Müzesi"
+        ]
       },
       {
         "city": "Şafşavan",
@@ -19306,7 +20054,15 @@
       },
       {
         "city": "Rabat",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Avdaya Kasbahı",
+          "V. Muhammed Mozolesi",
+          "Aziz Petrus Katedrali",
+          "Tarih ve Medeniyetler Müzesi",
+          "Bab er-Rouah",
+          "Şella"
+        ]
       },
       {
         "city": "Essaouira",
@@ -19627,7 +20383,15 @@
     "maps": [
       {
         "city": "Meksiko",
-        "count": 32
+        "count": 36,
+        "top": [
+          "Ulusal Antropoloji Müzesi",
+          "Chapultepec Kalesi",
+          "Palacio de Bellas Artes",
+          "Meksiko Metropolitan Katedrali",
+          "Templo Mayor",
+          "Ulusal Saray"
+        ]
       },
       {
         "city": "Oaxaca",
@@ -20202,15 +20966,39 @@
     "maps": [
       {
         "city": "Kuala Lumpur",
-        "count": 34
+        "count": 38,
+        "top": [
+          "Malezya İslam Sanatları Müzesi",
+          "Malezya Ulusal Camii",
+          "Merdeka Meydanı",
+          "Jamek Camii",
+          "Kuala Lumpur Kulesi",
+          "Petronas İkiz Kuleleri"
+        ]
       },
       {
         "city": "George Town",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Cornwallis Kalesi",
+          "Aziz George Kilisesi",
+          "Sri Mahamariamman Tapınağı",
+          "Kapitan Keling Camii",
+          "Kek Lok Si Tapınağı",
+          "Penang Tepesi"
+        ]
       },
       {
         "city": "Malakka",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Cheng Hoon Teng Tapınağı",
+          "Kampung Kling Camii",
+          "Mesih Kilisesi",
+          "Aziz Pavlus Kilisesi",
+          "Malakka Sultanlığı Saray Müzesi",
+          "A Famosa"
+        ]
       },
       {
         "city": "Ipoh",
@@ -20538,15 +21326,39 @@
     "maps": [
       {
         "city": "Oslo",
-        "count": 33
+        "count": 37,
+        "top": [
+          "Munch Müzesi",
+          "Oslo Opera Binası",
+          "Akershus Kalesi",
+          "Oslo Belediye Binası",
+          "Vigeland Heykel Parkı",
+          "Fram Müzesi"
+        ]
       },
       {
         "city": "Bergen",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Bergenhus Kalesi",
+          "Azize Meryem Kilisesi",
+          "Bryggen",
+          "Hansa Müzesi",
+          "Fløyen",
+          "Fantoft Direkli Kilisesi"
+        ]
       },
       {
         "city": "Trondheim",
-        "count": 22
+        "count": 24,
+        "top": [
+          "Munkholmen",
+          "Stiftsgården Kraliyet Konutu",
+          "Nidaros Katedrali",
+          "Eski Şehir Köprüsü",
+          "Kristiansten Kalesi",
+          "Ringve Müzesi"
+        ]
       },
       {
         "city": "Tromsø",
@@ -20707,7 +21519,7 @@
       [
         "Wellington",
         "Yeni Zelanda Te Papa Tongarewa Müzesi",
-        "Wellington Museum",
+        "Wellington Müzesi",
         "Dev kalamar ve Maori toplanma evini gör. Rıhtım boyunca yürüyüp eski gümrük deposundaki müzede liman tarihini öğren."
       ],
       [
@@ -20729,11 +21541,27 @@
     "maps": [
       {
         "city": "Wellington",
-        "count": 32
+        "count": 36,
+        "top": [
+          "Zealandia",
+          "Wellington Botanik Bahçesi",
+          "Yeni Zelanda Parlamentosu",
+          "Wellington Müzesi",
+          "City Gallery Wellington",
+          "Yeni Zelanda Te Papa Tongarewa Müzesi"
+        ]
       },
       {
         "city": "Auckland",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Auckland Liman Köprüsü",
+          "Sky Tower",
+          "Auckland Sanat Galerisi",
+          "Auckland Domain Parkı",
+          "Auckland Savaş Anıtı Müzesi",
+          "One Tree Hill (Maungakiekie)"
+        ]
       },
       {
         "city": "Queenstown",
@@ -20998,11 +21826,27 @@
     "maps": [
       {
         "city": "Lima",
-        "count": 35
+        "count": 41,
+        "top": [
+          "San Francisco Bazilikası ve Manastırı",
+          "Lima Katedrali",
+          "Plaza Mayor",
+          "İtalyan Sanatı Müzesi",
+          "Larco Müzesi",
+          "Huaca Pucllana"
+        ]
       },
       {
         "city": "Cusco",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Qenko",
+          "Sacsayhuamán",
+          "Cusco Katedrali",
+          "Plaza de Armas",
+          "Compañía de Jesús Kilisesi",
+          "Coricancha"
+        ]
       },
       {
         "city": "Arequipa",
@@ -21256,19 +22100,51 @@
     "maps": [
       {
         "city": "Varşova",
-        "count": 35
+        "count": 38,
+        "top": [
+          "Eski Şehir Pazar Meydanı",
+          "Aziz Yuhanna Katedrali",
+          "Varşova Kraliyet Sarayı",
+          "POLIN Polonya Yahudileri Tarihi Müzesi",
+          "Palace of Culture and Science",
+          "Łazienki Parkı"
+        ]
       },
       {
         "city": "Krakov",
-        "count": 23
+        "count": 24,
+        "top": [
+          "National Museum",
+          "Czartoryski Müzesi",
+          "Azize Meryem Bazilikası",
+          "Sukiennice",
+          "Wawel Katedrali",
+          "Wawel Kalesi"
+        ]
       },
       {
         "city": "Gdańsk",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Avrupa Dayanışma Merkezi",
+          "İkinci Dünya Savaşı Müzesi",
+          "Gdańsk Vinci",
+          "Azize Meryem Bazilikası",
+          "Ana Şehir Belediye Binası",
+          "Neptün Çeşmesi"
+        ]
       },
       {
         "city": "Wrocław",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Yüzüncü Yıl Salonu",
+          "Wrocław Katedrali",
+          "Wrocław Ulusal Müzesi",
+          "Racławice Panoraması",
+          "Pazar Meydanı",
+          "Eski Belediye Binası"
+        ]
       },
       {
         "city": "Poznań",
@@ -21592,11 +22468,27 @@
     "maps": [
       {
         "city": "Moskova",
-        "count": 34
+        "count": 38,
+        "top": [
+          "Tretyakov Galerisi",
+          "Aziz Vasil Katedrali",
+          "Kızıl Meydan",
+          "Kremlin",
+          "Puşkin Müzesi",
+          "Kurtarıcı İsa Katedrali"
+        ]
       },
       {
         "city": "Sankt Petersburg",
-        "count": 22
+        "count": 24,
+        "top": [
+          "Petro ve Pavel Kalesi",
+          "Ermitaj Müzesi",
+          "Saint Isaac Katedrali",
+          "Kazan Katedrali",
+          "Kanlı Kurtarıcı Kilisesi",
+          "Rus Devlet Müzesi"
+        ]
       },
       {
         "city": "Kazan",
@@ -21913,7 +22805,15 @@
     "maps": [
       {
         "city": "Singapur",
-        "count": 34
+        "count": 37,
+        "top": [
+          "Singapur Botanik Bahçeleri",
+          "National Museum of Singapore",
+          "Merlion Park",
+          "Helix Köprüsü",
+          "Marina Bay Sands",
+          "Gardens by the Bay"
+        ]
       },
       {
         "city": "Chinatown",
@@ -22446,7 +23346,7 @@
       [
         "Ljubljana",
         "Ljubljana Kalesi",
-        "Dragon Bridge",
+        "Ejderha Köprüsü",
         "Füniküler ya da patikayla kaleye çık. Dönüşte şehrin simgesi ejderhaların bulunduğu 1901 tarihli köprüye in."
       ],
       [
@@ -22458,7 +23358,7 @@
       [
         "Ljubljana",
         "National Gallery",
-        "Tivoli Park",
+        "Tivoli Parkı",
         "Sloven izlenimcilerini gör. Ağaçlı Jakopič yolundan şehrin en büyük parkına girip açık hava fotoğraf sergisine bak."
       ]
     ],
@@ -22468,7 +23368,15 @@
     "maps": [
       {
         "city": "Ljubljana",
-        "count": 35
+        "count": 35,
+        "top": [
+          "Tivoli Parkı",
+          "Prešeren Meydanı",
+          "Üçlü Köprü",
+          "Ljubljana Katedrali",
+          "Ejderha Köprüsü",
+          "Ljubljana Kalesi"
+        ]
       },
       {
         "city": "Bled",
@@ -22857,11 +23765,27 @@
     "maps": [
       {
         "city": "Bangkok",
-        "count": 33
+        "count": 38,
+        "top": [
+          "Büyük Saray",
+          "Zümrüt Buda Tapınağı",
+          "Bangkok Ulusal Müzesi",
+          "Khaosan Road",
+          "Demokrasi Anıtı",
+          "Yaowarat Caddesi"
+        ]
       },
       {
         "city": "Chiang Mai",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Doi Suthep-Pui Ulusal Parkı",
+          "Chiang Mai Hayvanat Bahçesi",
+          "Chiang Mai Ulusal Müzesi",
+          "Wat Phra Singh",
+          "Wiang Kum Kam",
+          "Wat Chang Kham"
+        ]
       },
       {
         "city": "Phuket",
@@ -22869,7 +23793,15 @@
       },
       {
         "city": "Ayutthaya",
-        "count": 21
+        "count": 24,
+        "top": [
+          "Chao Sam Phraya Ulusal Müzesi",
+          "Wat Phra Ram",
+          "Wat Phra Si Sanphet",
+          "Wat Lokayasutharam",
+          "Wat Chaiwatthanaram",
+          "Aziz Yusuf Kilisesi"
+        ]
       },
       {
         "city": "Chiang Rai",
@@ -23232,7 +24164,7 @@
       [
         "Tunus",
         "Bab El Bahr",
-        "Grande Mosquée Zitouna",
+        "Zeytune Camii",
         "Yeni şehirle medinayı ayıran Deniz Kapısı’ndan geç. Kapalı çarşı sokaklarından 8. yüzyılda temelleri atılan camiye ulaş."
       ],
       [
@@ -23243,7 +24175,7 @@
       ],
       [
         "Tunus",
-        "Cathedral of St. Vincent de Paul",
+        "Aziz Vincent de Paul Katedrali",
         "Théâtre Municipal",
         "1897’de açılan katedralin farklı üslupları birleştiren cephesini gör. Habib Burgiba Caddesi boyunca art nouveau tiyatroya yürü."
       ]
@@ -23254,11 +24186,27 @@
     "maps": [
       {
         "city": "Tunus",
-        "count": 31
+        "count": 34,
+        "top": [
+          "Bardo Ulusal Müzesi",
+          "Sidi Mahrez Camii",
+          "Tunus Medinası",
+          "Hammuda Paşa Camii",
+          "Zeytune Camii",
+          "Aziz Vincent de Paul Katedrali"
+        ]
       },
       {
         "city": "Kartaca",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Kartaca Amfitiyatrosu",
+          "La Malga Sarnıçları",
+          "Acropolium",
+          "Byrsa Tepesi",
+          "Pön Limanları",
+          "Kartaca Tofeti"
+        ]
       },
       {
         "city": "Sidi Bu Said",
@@ -23629,8 +24577,8 @@
       ],
       [
         "Taipei",
-        "228 Peace Park",
-        "National Taiwan Museum",
+        "228 Barış Parkı",
+        "Ulusal Tayvan Müzesi",
         "1947’deki baskının kurbanlarını anan parkta müzeye uğra. Kuzey ucundaki kubbeli binada adanın doğa ve kültür tarihini izle."
       ],
       [
@@ -23646,11 +24594,27 @@
     "maps": [
       {
         "city": "Taipei",
-        "count": 32
+        "count": 35,
+        "top": [
+          "Ulusal Saray Müzesi",
+          "Longshan Tapınağı",
+          "Ulusal Tayvan Müzesi",
+          "228 Barış Parkı",
+          "Çan Kay Şek Anıt Salonu",
+          "Taipei 101"
+        ]
       },
       {
         "city": "Tainan",
-        "count": 22
+        "count": 24,
+        "top": [
+          "Koxinga Tapınağı",
+          "Tainan Konfüçyüs Tapınağı",
+          "Tayvan Edebiyatı Müzesi",
+          "Çihkan Kulesi",
+          "Zeelandia Kalesi",
+          "Ebedî Altın Kale"
+        ]
       },
       {
         "city": "Kaohsiung",
@@ -23842,7 +24806,15 @@
     "maps": [
       {
         "city": "Montevideo",
-        "count": 36
+        "count": 40,
+        "top": [
+          "Montevideo Tepesi",
+          "Yasama Sarayı",
+          "Palacio Salvo",
+          "Bağımsızlık Meydanı",
+          "Teatro Solís",
+          "Montevideo Metropolitan Katedrali"
+        ]
       },
       {
         "city": "Colonia del Sacramento",
@@ -23914,23 +24886,63 @@
     "maps": [
       {
         "city": "New York",
-        "count": 31
+        "count": 34,
+        "top": [
+          "Empire State Building",
+          "Chrysler Binası",
+          "Times Square",
+          "MoMA",
+          "Central Park",
+          "Brooklyn Köprüsü"
+        ]
       },
       {
         "city": "San Francisco",
-        "count": 23
+        "count": 27,
+        "top": [
+          "San Francisco Modern Sanat Müzesi",
+          "Transamerica Piramidi",
+          "Lombard Street",
+          "Alcatraz Adası",
+          "California Academy of Sciences",
+          "Golden Gate Köprüsü"
+        ]
       },
       {
         "city": "Chicago",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Willis Tower",
+          "Millennium Park",
+          "Cloud Gate",
+          "Art Institute of Chicago",
+          "Buckingham Çeşmesi",
+          "Field Museum of Natural History"
+        ]
       },
       {
         "city": "Washington",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Ulusal Sanat Galerisi",
+          "National Museum of Natural History",
+          "Beyaz Saray",
+          "Washington Anıtı",
+          "Lincoln Anıtı",
+          "Thomas Jefferson Anıtı"
+        ]
       },
       {
         "city": "New Orleans",
-        "count": 21
+        "count": 23,
+        "top": [
+          "Saint Louis Mezarlığı",
+          "The Cabildo",
+          "Saint Louis Katedrali",
+          "Jackson Meydanı",
+          "French Market",
+          "Ulusal İkinci Dünya Savaşı Müzesi"
+        ]
       }
     ],
     "atlasFile": true,
@@ -23956,13 +24968,13 @@
     "days": [
       [
         "Taşkent",
-        "State Museum of the Temurids",
+        "Emir Timur Müzesi",
         "Amir Temur Square",
         "Mavi kubbeli müzede Timurlu dönemini izle. Karşısındaki meydanda atlı heykeli ve Hotel Uzbekistan’ı gör."
       ],
       [
         "Taşkent",
-        "State Museum of Applied Arts",
+        "Uygulamalı Sanatlar Müzesi",
         "Mustakillik Maydoni",
         "Eski bir diplomat konağındaki müzede çini, işleme ve ahşap oymalara bak. Metroya binip süslü istasyonlardan birkaçını gör, bağımsızlık meydanında in."
       ],
@@ -23979,19 +24991,51 @@
     "maps": [
       {
         "city": "Taşkent",
-        "count": 32
+        "count": 35,
+        "top": [
+          "Çorsu Pazarı",
+          "Kukeldaş Medresesi",
+          "Uygulamalı Sanatlar Müzesi",
+          "Navoi Tiyatrosu",
+          "Özbekistan Tarih Müzesi",
+          "Emir Timur Müzesi"
+        ]
       },
       {
         "city": "Semerkant",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Gur-i Emir",
+          "Registan",
+          "Bibi Hanım Camii",
+          "Siyob Bazaar",
+          "Şah-ı Zinde",
+          "Uluğ Bey Rasathanesi"
+        ]
       },
       {
         "city": "Buhara",
-        "count": 20
+        "count": 24,
+        "top": [
+          "Chor Minor",
+          "Kalyan Minaresi",
+          "Ark Kalesi",
+          "Bolo Havuz Camii",
+          "Çeşme-i Eyüp Türbesi",
+          "Samani Türbesi"
+        ]
       },
       {
         "city": "Hive",
-        "count": 20
+        "count": 23,
+        "top": [
+          "Nurullabay Sarayı",
+          "Muhammed Emin Han Medresesi",
+          "Köhne Ark",
+          "Hive Cuma Camii",
+          "Pehlivan Mahmud Türbesi",
+          "İslam Hoca Medresesi"
+        ]
       },
       {
         "city": "Şehrisebz",
@@ -24159,7 +25203,7 @@
       ],
       [
         "Hanoi",
-        "Temple of Literature",
+        "Edebiyat Tapınağı",
         "St. Joseph's Cathedral",
         "1070’te kurulan Konfüçyüs tapınağında doktora stellerini gör. Araçla ya da yürüyerek 1886 tarihli katedrale geçip çevresindeki kafelerde mola ver."
       ],
@@ -24176,11 +25220,27 @@
     "maps": [
       {
         "city": "Hanoi",
-        "count": 32
+        "count": 36,
+        "top": [
+          "Ho Chi Minh Anıtmezarı",
+          "Tek Sütunlu Pagoda",
+          "Thăng Long İmparatorluk Kalesi",
+          "Edebiyat Tapınağı",
+          "Hỏa Lò Hapishanesi",
+          "Hoàn Kiếm Gölü"
+        ]
       },
       {
         "city": "Ho Chi Minh",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Savaş Kalıntıları Müzesi",
+          "Yeniden Birleşme Sarayı",
+          "Saygon Notre-Dame Bazilikası",
+          "Saygon Operası",
+          "Bến Thành Pazarı",
+          "Thiên Hậu Tapınağı"
+        ]
       },
       {
         "city": "Hoi An",
@@ -24411,7 +25471,7 @@
       [
         "Cape Town",
         "Nobel Square",
-        "Signal Hill Frame",
+        "Signal Hill",
         "Waterfront’ta ülkenin dört Nobel Barış Ödülü sahibinin heykellerini gör. Gün batımı için araçla Signal Hill’e çık."
       ]
     ],
@@ -24421,7 +25481,15 @@
     "maps": [
       {
         "city": "Cape Town",
-        "count": 27
+        "count": 31,
+        "top": [
+          "Zeitz MOCAA",
+          "Castle of Good Hope",
+          "Iziko Güney Afrika Müzesi",
+          "Signal Hill",
+          "Masa Dağı",
+          "Kirstenbosch Botanik Bahçesi"
+        ]
       },
       {
         "city": "Johannesburg",
